@@ -54,6 +54,7 @@ categories:
           - url: https://github.com/AlexBarinov/GarminHikeDifficulty
           - url: https://github.com/axl13/PowerAdjuster
           - url: https://github.com/Bimtino/ActivityMonitor
+            description: "Activity data field for round Garmin watches"
           - url: https://github.com/britiger/PauseTimer-connectiq
           - url: https://github.com/britiger/PauseTimer-connectiq-cm
           - url: https://github.com/bugjam/garmin-eta
@@ -798,6 +799,7 @@ categories:
           - url: https://github.com/Tigge/FIT-to-TCX
           - url: https://github.com/tormoder/fit
           - url: https://github.com/zzyandzzy/fit-rust
+            description: "Reads, writes, and merges Garmin FIT files"
       - name: Maps
         repos:
           - url: https://github.com/freizeitkarte/fzk-mde-garmin
