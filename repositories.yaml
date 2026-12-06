@@ -17,6 +17,7 @@ categories:
       - url: https://github.com/Pythe1337N/garmin-connect
         description: JavaScript client to get or set Garmin Connect data
       - url: https://github.com/sealbro/dotnet.garmin.connect
+      - url: https://github.com/garmin/connect-personal-api-python
   - name: Companion & Mobile SDK
     repos:
       - url: https://github.com/AldoSusanto/mHealth-Project
@@ -800,6 +801,7 @@ categories:
           - url: https://github.com/tormoder/fit
           - url: https://github.com/zzyandzzy/fit-rust
             description: "Reads, writes, and merges Garmin FIT files"
+          - url: https://github.com/sports-alliance/sports-lib
       - name: Maps
         repos:
           - url: https://github.com/freizeitkarte/fzk-mde-garmin
@@ -826,6 +828,8 @@ categories:
           - url: https://github.com/tumic0/GPXSee
             description: "GPS log viewer and analyzer for GPX, TCX, KML, and FIT"
           - url: https://github.com/yihong0618/running_page
+          - url: https://github.com/progweb/gpx2video
+          - url: https://github.com/leonzzz435/garmin-ai-coach
   - name: Developer Tools
     subcategories:
       - name: Editors & LSP
@@ -933,6 +937,7 @@ categories:
             description: Export Fitbit body, activity, and GPS for Connect
           - url: https://github.com/snstac/inrcot
           - url: https://github.com/sydspost/Garmin-Connect-Workout-and-Schedule-creator
+          - url: https://github.com/JayQueue/MyWhoosh2Garmin
   - name: MCP Servers
     repos:
       - url: https://github.com/eddmann/garmin-connect-mcp
