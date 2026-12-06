@@ -3,7 +3,7 @@
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-garmin?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-116-06b6d4)
-[![Contributors](https://img.shields.io/github/contributors/abordage/awesome-garmin?color=2563eb)](https://github.com/abordage/awesome-garmin/graphs/contributors)
+[![Contributors](https://img.shields.io/github/contributors/abordage/awesome-garmin?color=blue)](https://github.com/abordage/awesome-garmin/graphs/contributors)
 ![Total Stars](https://img.shields.io/badge/total%20stars-33,143-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-garmin)](LICENSE)
 
