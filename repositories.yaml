@@ -18,6 +18,7 @@ categories:
         description: JavaScript client to get or set Garmin Connect data
       - url: https://github.com/sealbro/dotnet.garmin.connect
       - url: https://github.com/garmin/connect-personal-api-python
+        description: "Python client and CLI for Garmin Connect"
   - name: Companion & Mobile SDK
     repos:
       - url: https://github.com/AldoSusanto/mHealth-Project
@@ -802,6 +803,7 @@ categories:
           - url: https://github.com/zzyandzzy/fit-rust
             description: "Reads, writes, and merges Garmin FIT files"
           - url: https://github.com/sports-alliance/sports-lib
+            description: "Parses FIT, GPX, and TCX into activity models"
       - name: Maps
         repos:
           - url: https://github.com/freizeitkarte/fzk-mde-garmin
