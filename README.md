@@ -3,6 +3,7 @@
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-garmin?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-116-06b6d4)
+[![Contributors](https://img.shields.io/github/contributors/abordage/awesome-garmin?color=06b6d4)](https://github.com/abordage/awesome-garmin/graphs/contributors)
 ![Total Stars](https://img.shields.io/badge/total%20stars-33,143-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-garmin)](LICENSE)
 
@@ -261,7 +262,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 
 ---
 
-## 🌱 40 rising
+## 🌱 38 rising
 
 > Updated in the last two months, and still under the star threshold. Newest first.
 
@@ -303,8 +304,6 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 1. [Gumix/garmin-watchfaces](https://github.com/Gumix/garmin-watchfaces) — Garmin Watch Faces ☆`3`
 1. [DavidBaddeley/connectiq-tester](https://github.com/DavidBaddeley/connectiq-tester) — Docker image that builds a Connect IQ app ☆`6`
 1. [flocsy/BodyBatteryDF](https://github.com/flocsy/BodyBatteryDF) — Body Battery data field for Garmin watches ☆`1`
-1. [bderusha/GarminIQ-CoachCompanion](https://github.com/bderusha/GarminIQ-CoachCompanion) — GarminIQ Data Field app for using the RunWalkRun method ☆`6`
-1. [ChelsWin/Tasker-Trigger](https://github.com/ChelsWin/Tasker-Trigger) — Trigger Tasker tasks from your Garmin watch ☆`5`
 
 
 
