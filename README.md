@@ -270,8 +270,8 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 1. [arsfabula/Insta360-Remote-CIQ](https://github.com/arsfabula/Insta360-Remote-CIQ) — Garmin Connect IQ Remote for Insta360 Cameras ☆`15`
 1. [Norulab/phosphore-connect-iq](https://github.com/Norulab/phosphore-connect-iq) — Digital watch face with a time-driven Lissajous curve ☆`0`
 1. [openhab/openhab-garmin](https://github.com/openhab/openhab-garmin) — Garmin widget for an openHAB home-automation server ☆`7`
-1. [zzyandzzy/fit-rust](https://github.com/zzyandzzy/fit-rust) — fit-rust is a Rust library designed for reading, writing, and merging FIT protocol files. ☆`13`
-1. [Bimtino/ActivityMonitor](https://github.com/Bimtino/ActivityMonitor) — Garmin ConnectIQ activity data field for a round display. Fenix 3 and D2 Bravo watches supported. ☆`3`
+1. [zzyandzzy/fit-rust](https://github.com/zzyandzzy/fit-rust) — Reads, writes, and merges Garmin FIT files ☆`13`
+1. [Bimtino/ActivityMonitor](https://github.com/Bimtino/ActivityMonitor) — Activity data field for round Garmin watches ☆`3`
 1. [garmin/fit-c-sdk](https://github.com/garmin/fit-c-sdk) — Official Garmin FIT C SDK ☆`5`
 1. [garmin/fit-cpp-sdk](https://github.com/garmin/fit-cpp-sdk) — Official Garmin FIT C++ SDK ☆`3`
 1. [buessow/garmin](https://github.com/buessow/garmin) — Glucose displays for Garmin devices. ☆`12`
