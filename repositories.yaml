@@ -832,6 +832,8 @@ categories:
           - url: https://github.com/yihong0618/running_page
           - url: https://github.com/progweb/gpx2video
           - url: https://github.com/leonzzz435/garmin-ai-coach
+          - url: https://github.com/Lallassu/garmin-runner
+            description: Treadmill YouTube runs synced to a Garmin watch over Bluetooth
   - name: Developer Tools
     subcategories:
       - name: Editors & LSP
