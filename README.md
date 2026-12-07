@@ -130,7 +130,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 - Runs Home Assistant scenes and toggles lights and switches [hatl/hasscontrol](https://github.com/hatl/hasscontrol) ☆`275`
 - Store and show barcodes and QR codes on the watch [macherel/Barcode-Wallet](https://github.com/macherel/Barcode-Wallet) ☆`76`
 - Connect IQ widget for sunrise, sunset, dawn, dusk and blue hour [haraldh/SunCalc](https://github.com/haraldh/SunCalc) ☆`40`
-- ConnectIQ widget for generating TOTP authentication codes. [uaraven/otpauth-ciq](https://github.com/uaraven/otpauth-ciq) ☆`20`
+- Connect IQ widget for TOTP codes [uaraven/otpauth-ciq](https://github.com/uaraven/otpauth-ciq) ☆`20`
 - Charts battery drain and estimates time left [individual-it/BatteryGuesstimate](https://github.com/individual-it/BatteryGuesstimate) ☆`16`
 - Garmin widget for controlling ANT+ lights [maca88/BikeLightsControl](https://github.com/maca88/BikeLightsControl) ☆`22`
 - Phone notifications as bitmaps on a Connect IQ widget [starryalley/Unquestionify](https://github.com/starryalley/Unquestionify) ☆`18`
@@ -149,7 +149,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 **FIT**
 
 - Python library to parse ANT/Garmin .FIT files [dtcooper/python-fitparse](https://github.com/dtcooper/python-fitparse) ☆`826`
-- A FIT file parsing and decoding library written in Python3 [polyvertex/fitdecode](https://github.com/polyvertex/fitdecode) ☆`224`
+- Parses and decodes FIT files in Python [polyvertex/fitdecode](https://github.com/polyvertex/fitdecode) ☆`224`
 - Go FIT SDK for protocol v2 encode and decode [muktihari/fit](https://github.com/muktihari/fit) ☆`185`
 - Parses FIT, GPX, and TCX into activity models [sports-alliance/sports-lib](https://github.com/sports-alliance/sports-lib) ☆`178`
 - Official Garmin FIT Python SDK [garmin/fit-python-sdk](https://github.com/garmin/fit-python-sdk) ☆`173`
@@ -159,7 +159,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 - Cross-platform FIT file analyzer for Windows, Mac, Linux [Nick2bad4u/FitFileViewer](https://github.com/Nick2bad4u/FitFileViewer) ☆`71`
 - Create FIT workouts, schedules, and courses [jpickup/GarminTools](https://github.com/jpickup/GarminTools) ☆`67`
 - Converts FIT files to text and repairs damaged ones [garmin/fit-sdk-tools](https://github.com/garmin/fit-sdk-tools) ☆`61`
-- Client-side FIT/GPX/TCX viz, edit, convert, and merge [openivity/openivity.github.io](https://github.com/openivity/openivity.github.io) ☆`44`
+- Edits, converts, merges FIT, GPX, and TCX in the browser [openivity/openivity.github.io](https://github.com/openivity/openivity.github.io) ☆`44`
 - Official Garmin FIT Java SDK [garmin/fit-java-sdk](https://github.com/garmin/fit-java-sdk) ☆`38`
 - Official Garmin FIT Objective-C SDK [garmin/fit-objective-c-sdk](https://github.com/garmin/fit-objective-c-sdk) ☆`35`
 - Official Garmin FIT Swift SDK [garmin/fit-swift-sdk](https://github.com/garmin/fit-swift-sdk) ☆`26`
@@ -181,7 +181,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 - Analyze data from swim, bike and run activities [alex-hhh/ActivityLog2](https://github.com/alex-hhh/ActivityLog2) ☆`370`
 - Telemetry (GPS) data overlay on videos [peregin/gps-overlay-on-video](https://github.com/peregin/gps-overlay-on-video) ☆`363`
 - Strava and Garmin activities as GitHub-style graphs [aspain/git-sweaty](https://github.com/aspain/git-sweaty) ☆`272`
-- Creating video with telemetry overlay from GPX data [progweb/gpx2video](https://github.com/progweb/gpx2video) ☆`313`
+- Builds a video with a GPX telemetry overlay [progweb/gpx2video](https://github.com/progweb/gpx2video) ☆`313`
 - Offline desktop dashboard for Garmin FIT files [arpanghosh8453/fit-dashboard](https://github.com/arpanghosh8453/fit-dashboard) ☆`246`
 - Collects and charts Garmin, Suunto, Coros, and Wahoo data [jimmykane/quantified-self](https://github.com/jimmykane/quantified-self) ☆`240`
 - Builds a training report and a 4-week plan from Connect [leonzzz435/garmin-ai-coach](https://github.com/leonzzz435/garmin-ai-coach) ☆`157`
@@ -193,8 +193,8 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 <a id="developer-tools--editors--lsp"></a>
 **Editors & LSP**
 
-- A VSCode extension for Garmin MonkeyC [markw65/prettier-extension-monkeyc](https://github.com/markw65/prettier-extension-monkeyc) ☆`19`
-- A prettier plugin for Garmin monkey-c [markw65/prettier-plugin-monkeyc](https://github.com/markw65/prettier-plugin-monkeyc) ☆`18`
+- Prettier extension for Monkey C in VS Code [markw65/prettier-extension-monkeyc](https://github.com/markw65/prettier-extension-monkeyc) ☆`19`
+- Prettier plugin for Monkey C [markw65/prettier-plugin-monkeyc](https://github.com/markw65/prettier-plugin-monkeyc) ☆`18`
 
 <a id="developer-tools--sdk--tooling"></a>
 **SDK & Tooling**
@@ -203,7 +203,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 - Connect IQ samples and FAQ notes [Likenttt/garmin-connectiq-samples-brief-explanations](https://github.com/Likenttt/garmin-connectiq-samples-brief-explanations) ☆`144`
 - Garmin's Connect IQ SDK Manager as an AppImage [pcolby/connectiq-sdk-manager](https://github.com/pcolby/connectiq-sdk-manager) ☆`49`
 - Shell scripts that list Connect IQ devices and SDKs [flocsy/garmin-dev-tools](https://github.com/flocsy/garmin-dev-tools) ☆`25`
-- Utilities for optimizing monkeyc projects [markw65/monkeyc-optimizer](https://github.com/markw65/monkeyc-optimizer) ☆`19`
+- Optimizes Monkey C projects [markw65/monkeyc-optimizer](https://github.com/markw65/monkeyc-optimizer) ☆`19`
 ## Integrations
 
 
@@ -267,7 +267,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 1. Analyze data from swim, bike and run activities [alex-hhh/ActivityLog2](https://github.com/alex-hhh/ActivityLog2) ☆`370`
 1. Telemetry (GPS) data overlay on videos [peregin/gps-overlay-on-video](https://github.com/peregin/gps-overlay-on-video) ☆`363`
 1. Convert Peloton workouts to FIT and upload [philosowaffle/peloton-to-garmin](https://github.com/philosowaffle/peloton-to-garmin) ☆`360`
-1. Creating video with telemetry overlay from GPX data [progweb/gpx2video](https://github.com/progweb/gpx2video) ☆`313`
+1. Builds a video with a GPX telemetry overlay [progweb/gpx2video](https://github.com/progweb/gpx2video) ☆`313`
 1. Export Mi | Xiaomi scale & Omron data to Garmin Connect [RobertWojtowicz/export2garmin](https://github.com/RobertWojtowicz/export2garmin) ☆`276`
 1. Runs Home Assistant scenes and toggles lights and switches [hatl/hasscontrol](https://github.com/hatl/hasscontrol) ☆`275`
 1. Strava and Garmin activities as GitHub-style graphs [aspain/git-sweaty](https://github.com/aspain/git-sweaty) ☆`272`
@@ -276,7 +276,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 1. Collects and charts Garmin, Suunto, Coros, and Wahoo data [jimmykane/quantified-self](https://github.com/jimmykane/quantified-self) ☆`240`
 1. BLE scale bridge to Connect, Strava, MQTT, and files [KristianP26/ble-scale-sync](https://github.com/KristianP26/ble-scale-sync) ☆`236`
 1. 34-segment watch face with moon, weather, and health [ludw/Segment34mkII](https://github.com/ludw/Segment34mkII) ☆`230`
-1. A FIT file parsing and decoding library written in Python3 [polyvertex/fitdecode](https://github.com/polyvertex/fitdecode) ☆`224`
+1. Parses and decodes FIT files in Python [polyvertex/fitdecode](https://github.com/polyvertex/fitdecode) ☆`224`
 1. Sync Hevy workouts, sets, and HR to Garmin Connect [drkostas/hevy2garmin](https://github.com/drkostas/hevy2garmin) ☆`202`
 1. MCP with 61 Garmin Connect health and fitness tools [Nicolasvegam/garmin-connect-mcp](https://github.com/Nicolasvegam/garmin-connect-mcp) ☆`193`
 1. Go FIT SDK for protocol v2 encode and decode [muktihari/fit](https://github.com/muktihari/fit) ☆`185`
