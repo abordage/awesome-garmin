@@ -48,8 +48,8 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 - Python 3 wrapper to read and write Garmin Connect [cyberjunky/python-garminconnect](https://github.com/cyberjunky/python-garminconnect) ☆`3,307`
 - Python client and CLI for Garmin Connect [garmin/connect-personal-api-python](https://github.com/garmin/connect-personal-api-python) ☆`131`
 - Command line tool for managing Garmin workouts. [mkuthan/garmin-workouts](https://github.com/mkuthan/garmin-workouts) ☆`128`
-- Unofficial garmin connect client [sealbro/dotnet.garmin.connect](https://github.com/sealbro/dotnet.garmin.connect) ☆`46`
-- YAGCC: Yet Another Garmin Connect Client [lswiderski/yet-another-garmin-connect-client](https://github.com/lswiderski/yet-another-garmin-connect-client) ☆`45`
+- .NET client for Connect activity and health [sealbro/dotnet.garmin.connect](https://github.com/sealbro/dotnet.garmin.connect) ☆`46`
+- Uploads FIT activities to Garmin Connect [lswiderski/yet-another-garmin-connect-client](https://github.com/lswiderski/yet-another-garmin-connect-client) ☆`45`
 - Python library to interact with Garmin Connect API [bes-dev/garmy](https://github.com/bes-dev/garmy) ☆`66`
 - CLI for Connect activities, health, workouts, and devices [bpauli/gccli](https://github.com/bpauli/gccli) ☆`33`
 ## Companion & Mobile SDK
@@ -60,7 +60,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 - Android and Garmin Sleep as Android addon [urbandroid-team/Sleep-as-Android-Garmin-Addon](https://github.com/urbandroid-team/Sleep-as-Android-Garmin-Addon) ☆`60`
 - Garmin Connect App to import GPX and FIT files [gimportexportdevs/gimporter](https://github.com/gimportexportdevs/gimporter) ☆`32`
 - Android App to export GPX and FIT to garmin devices [gimportexportdevs/gexporter](https://github.com/gimportexportdevs/gexporter) ☆`31`
-- Garmin companion app for breadcrumb [pauljohnston2025/breadcrumb-mobile](https://github.com/pauljohnston2025/breadcrumb-mobile) ☆`21`
+- Sends GPX routes to the breadcrumb watch app [pauljohnston2025/breadcrumb-mobile](https://github.com/pauljohnston2025/breadcrumb-mobile) ☆`21`
 - Example iOS app using the Companion App SDK [garmin/connectiq-companion-app-example-ios](https://github.com/garmin/connectiq-companion-app-example-ios) ☆`34`
 - Make your phone calls from Garmin watch [grigorye/Handsfree](https://github.com/grigorye/Handsfree) ☆`16`
 - Two-way iOS companion and Connect IQ sample [MatyasKriz/ios-connect-iq-comms](https://github.com/MatyasKriz/ios-connect-iq-comms) ☆`17`
@@ -75,7 +75,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 - Free walking data field with stats for Garmin watches [wwarby/walker](https://github.com/wwarby/walker) ☆`70`
 - Garmin watch datafield that shows breadcrumb trail [pauljohnston2025/breadcrumb-garmin](https://github.com/pauljohnston2025/breadcrumb-garmin) ☆`25`
 - ANT+ LEV e-bike fields on Garmin Edge [maca88/E-Bike-Edge-MultiField](https://github.com/maca88/E-Bike-Edge-MultiField) ☆`18`
-- ActiveLook Garmin Datafield [ActiveLook/Garmin-Datafield-sample-code](https://github.com/ActiveLook/Garmin-Datafield-sample-code) ☆`16`
+- Shows live workout metrics in ActiveLook glasses [ActiveLook/Garmin-Datafield-sample-code](https://github.com/ActiveLook/Garmin-Datafield-sample-code) ☆`16`
 
 <a id="connect-iq--games"></a>
 **Games**
@@ -93,9 +93,9 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 - Varia radar vehicle counting on Connect IQ [kartoone/mybiketraffic](https://github.com/kartoone/mybiketraffic) ☆`66`
 - Sailing app with knots, heading, and race countdown [dmrrlc/connectiq-sailing](https://github.com/dmrrlc/connectiq-sailing) ☆`37`
 - Badminton application for Garmin watches [matco/badminton](https://github.com/matco/badminton) ☆`37`
-- Fork of GliderSK targeted towards paraglider pilots [ydutertre/myvario](https://github.com/ydutertre/myvario) ☆`38`
+- Variometer and live tracker for free flight [ydutertre/myvario](https://github.com/ydutertre/myvario) ☆`38`
 - Track navigation for Garmin watches [andan67/wormnav](https://github.com/andan67/wormnav) ☆`17`
-- Garmin Connect IQ Wprime Bal application [chanezgr/IQwprimebal](https://github.com/chanezgr/IQwprimebal) ☆`22`
+- Cycling data field that shows W-prime balance [chanezgr/IQwprimebal](https://github.com/chanezgr/IQwprimebal) ☆`22`
 - Seizure detector data source for Garmin IQ watches [OpenSeizureDetector/Garmin_SD](https://github.com/OpenSeizureDetector/Garmin_SD) ☆`16`
 - Contrast shower timer app for Garmin watches [aiMonster/Garmin-Contrast-Shower](https://github.com/aiMonster/Garmin-Contrast-Shower) ☆`20`
 
@@ -111,18 +111,18 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 
 - Garmin Connect IQ watch face [warmsound/crystal-face](https://github.com/warmsound/crystal-face) ☆`470`
 - 34-segment watch face with moon, weather, and health [ludw/Segment34mkII](https://github.com/ludw/Segment34mkII) ☆`230`
-- A Watchface for Garmin Smartwatches [blotspot/garmin-watchface-protomolecule](https://github.com/blotspot/garmin-watchface-protomolecule) ☆`91`
-- Watch Face application for Garmin smartwatch [Laverlin/Yet-Another-WatchFace](https://github.com/Laverlin/Yet-Another-WatchFace) ☆`69`
-- Garmin Smart Watch with Calendar & Weather [myneur/late](https://github.com/myneur/late) ☆`67`
+- Expanse-style watch face with broken letters [blotspot/garmin-watchface-protomolecule](https://github.com/blotspot/garmin-watchface-protomolecule) ☆`91`
+- Watch face with weather, a second zone, and rates [Laverlin/Yet-Another-WatchFace](https://github.com/Laverlin/Yet-Another-WatchFace) ☆`69`
+- Watch face with calendar and a 24-hour forecast [myneur/late](https://github.com/myneur/late) ☆`67`
 - Vivomove-style face with health, weather, and comms [fevieira27/MoveToBeActive](https://github.com/fevieira27/MoveToBeActive) ☆`46`
-- A watch face for Garmin Connect IQ devices [samuelmr/garmin-abouttime](https://github.com/samuelmr/garmin-abouttime) ☆`38`
+- Watch face that says the time in many dialects [samuelmr/garmin-abouttime](https://github.com/samuelmr/garmin-abouttime) ☆`38`
 - Watchface for Garmin Fenix 6 with a 34 Segment display [ludw/Segment34](https://github.com/ludw/Segment34) ☆`61`
 - Analog Swiss railway clock watch face [ahuggel/SwissRailwayClock](https://github.com/ahuggel/SwissRailwayClock) ☆`34`
-- Garmin Watch Face [causeri3/fine-o-clock](https://github.com/causeri3/fine-o-clock) ☆`46`
+- This is Fine watch face that animates with stress [causeri3/fine-o-clock](https://github.com/causeri3/fine-o-clock) ☆`46`
 - An animated Nyan Cat watchface for Garmin's wearable lineup. [sunpazed/garmin-nyan-cat](https://github.com/sunpazed/garmin-nyan-cat) ☆`23`
-- Watch face with stats plus phone battery [victorpaul/garmin-watchFace](https://github.com/victorpaul/garmin-watchFace) ☆`35`
+- Watch faces listed on the Connect IQ store [victorpaul/garmin-watchFace](https://github.com/victorpaul/garmin-watchFace) ☆`35`
 - Home for Garmin Connect IQ Projects [dennybiasiolli/garmin-connect-iq](https://github.com/dennybiasiolli/garmin-connect-iq) ☆`23`
-- Garmin Connect IQ watch face [SylvainGa/crystal-face](https://github.com/SylvainGa/crystal-face) ☆`20`
+- Crystal watch face fork with a Tesla battery [SylvainGa/crystal-face](https://github.com/SylvainGa/crystal-face) ☆`20`
 
 <a id="connect-iq--widgets"></a>
 **Widgets**
