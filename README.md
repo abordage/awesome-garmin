@@ -127,11 +127,11 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 <a id="connect-iq--widgets"></a>
 **Widgets**
 
-- Simple garmin widget to control home assistant scenes [hatl/hasscontrol](https://github.com/hatl/hasscontrol) ☆`275`
+- Runs Home Assistant scenes and toggles lights and switches [hatl/hasscontrol](https://github.com/hatl/hasscontrol) ☆`275`
 - Store and show barcodes and QR codes on the watch [macherel/Barcode-Wallet](https://github.com/macherel/Barcode-Wallet) ☆`76`
 - Connect IQ widget for sunrise, sunset, dawn, dusk and blue hour [haraldh/SunCalc](https://github.com/haraldh/SunCalc) ☆`40`
 - ConnectIQ widget for generating TOTP authentication codes. [uaraven/otpauth-ciq](https://github.com/uaraven/otpauth-ciq) ☆`20`
-- Battery estimation for Garmin sportwatches [individual-it/BatteryGuesstimate](https://github.com/individual-it/BatteryGuesstimate) ☆`16`
+- Charts battery drain and estimates time left [individual-it/BatteryGuesstimate](https://github.com/individual-it/BatteryGuesstimate) ☆`16`
 - Garmin widget for controlling ANT+ lights [maca88/BikeLightsControl](https://github.com/maca88/BikeLightsControl) ☆`22`
 - Phone notifications as bitmaps on a Connect IQ widget [starryalley/Unquestionify](https://github.com/starryalley/Unquestionify) ☆`18`
 - ConnectIQ widget for Tesla vehicle control [SylvainGa/Tesla-Link](https://github.com/SylvainGa/Tesla-Link) ☆`16`
@@ -158,7 +158,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 - Rust library to parse FIT formatted files [stadelmanma/fitparse-rs](https://github.com/stadelmanma/fitparse-rs) ☆`74`
 - Cross-platform FIT file analyzer for Windows, Mac, Linux [Nick2bad4u/FitFileViewer](https://github.com/Nick2bad4u/FitFileViewer) ☆`71`
 - Create FIT workouts, schedules, and courses [jpickup/GarminTools](https://github.com/jpickup/GarminTools) ☆`67`
-- Official Garmin FIT SDK Tools [garmin/fit-sdk-tools](https://github.com/garmin/fit-sdk-tools) ☆`61`
+- Converts FIT files to text and repairs damaged ones [garmin/fit-sdk-tools](https://github.com/garmin/fit-sdk-tools) ☆`61`
 - Client-side FIT/GPX/TCX viz, edit, convert, and merge [openivity/openivity.github.io](https://github.com/openivity/openivity.github.io) ☆`44`
 - Official Garmin FIT Java SDK [garmin/fit-java-sdk](https://github.com/garmin/fit-java-sdk) ☆`38`
 - Official Garmin FIT Objective-C SDK [garmin/fit-objective-c-sdk](https://github.com/garmin/fit-objective-c-sdk) ☆`35`
@@ -183,10 +183,10 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 - Strava and Garmin activities as GitHub-style graphs [aspain/git-sweaty](https://github.com/aspain/git-sweaty) ☆`272`
 - Creating video with telemetry overlay from GPX data [progweb/gpx2video](https://github.com/progweb/gpx2video) ☆`313`
 - Offline desktop dashboard for Garmin FIT files [arpanghosh8453/fit-dashboard](https://github.com/arpanghosh8453/fit-dashboard) ☆`246`
-- Central app for Garmin, Suunto, and Coros data [jimmykane/quantified-self](https://github.com/jimmykane/quantified-self) ☆`240`
-- AI-powered Garmin training insights & coaching [leonzzz435/garmin-ai-coach](https://github.com/leonzzz435/garmin-ai-coach) ☆`157`
+- Collects and charts Garmin, Suunto, Coros, and Wahoo data [jimmykane/quantified-self](https://github.com/jimmykane/quantified-self) ☆`240`
+- Builds a training report and a 4-week plan from Connect [leonzzz435/garmin-ai-coach](https://github.com/leonzzz435/garmin-ai-coach) ☆`157`
 - Annual activity heatmaps from Garmin and other data [Aebel-Shajan/year-in-data](https://github.com/Aebel-Shajan/year-in-data) ☆`107`
-- Self-hosted activity stats as a Strava Premium stand-in [RafaTatay/garming-stats](https://github.com/RafaTatay/garming-stats) ☆`83`
+- Local dashboard of Connect activities, maps, and fitness [RafaTatay/garming-stats](https://github.com/RafaTatay/garming-stats) ☆`83`
 ## Developer Tools
 
 
@@ -199,10 +199,10 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 <a id="developer-tools--sdk--tooling"></a>
 **SDK & Tooling**
 
-- A collection of Connect IQ apps. [garmin/connectiq-apps](https://github.com/garmin/connectiq-apps) ☆`598`
+- Official Connect IQ examples and Monkey Barrel libraries [garmin/connectiq-apps](https://github.com/garmin/connectiq-apps) ☆`598`
 - Connect IQ samples and FAQ notes [Likenttt/garmin-connectiq-samples-brief-explanations](https://github.com/Likenttt/garmin-connectiq-samples-brief-explanations) ☆`144`
 - Garmin's Connect IQ SDK Manager as an AppImage [pcolby/connectiq-sdk-manager](https://github.com/pcolby/connectiq-sdk-manager) ☆`49`
-- Tools for Garmin CIQ developers [flocsy/garmin-dev-tools](https://github.com/flocsy/garmin-dev-tools) ☆`25`
+- Shell scripts that list Connect IQ devices and SDKs [flocsy/garmin-dev-tools](https://github.com/flocsy/garmin-dev-tools) ☆`25`
 - Utilities for optimizing monkeyc projects [markw65/monkeyc-optimizer](https://github.com/markw65/monkeyc-optimizer) ☆`19`
 ## Integrations
 
@@ -210,7 +210,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 <a id="integrations--scales"></a>
 **Scales**
 
-- Synchronisation of Withings weight [jaroslawhartman/withings-sync](https://github.com/jaroslawhartman/withings-sync) ☆`705`
+- Syncs Withings weight and blood pressure to Connect [jaroslawhartman/withings-sync](https://github.com/jaroslawhartman/withings-sync) ☆`705`
 - Export Mi | Xiaomi scale & Omron data to Garmin Connect [RobertWojtowicz/export2garmin](https://github.com/RobertWojtowicz/export2garmin) ☆`276`
 - Export Mi Scale body composition to Garmin Connect [lswiderski/mi-scale-exporter](https://github.com/lswiderski/mi-scale-exporter) ☆`245`
 - BLE scale bridge to Connect, Strava, MQTT, and files [KristianP26/ble-scale-sync](https://github.com/KristianP26/ble-scale-sync) ☆`236`
@@ -258,8 +258,8 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 1. MCP server to access Garmin data [Taxuspt/garmin_mcp](https://github.com/Taxuspt/garmin_mcp) ☆`1,602`
 1. GPS log viewer and analyzer for GPX, TCX, KML, and FIT [tumic0/GPXSee](https://github.com/tumic0/GPXSee) ☆`1,271`
 1. Python library to parse ANT/Garmin .FIT files [dtcooper/python-fitparse](https://github.com/dtcooper/python-fitparse) ☆`826`
-1. Synchronisation of Withings weight [jaroslawhartman/withings-sync](https://github.com/jaroslawhartman/withings-sync) ☆`705`
-1. A collection of Connect IQ apps. [garmin/connectiq-apps](https://github.com/garmin/connectiq-apps) ☆`598`
+1. Syncs Withings weight and blood pressure to Connect [jaroslawhartman/withings-sync](https://github.com/jaroslawhartman/withings-sync) ☆`705`
+1. Official Connect IQ examples and Monkey Barrel libraries [garmin/connectiq-apps](https://github.com/garmin/connectiq-apps) ☆`598`
 1. Garmin Connect data in Home Assistant [cyberjunky/home-assistant-garmin_connect](https://github.com/cyberjunky/home-assistant-garmin_connect) ☆`596`
 1. Download Garmin Connect stats and GPX tracks [pe-st/garmin-connect-export](https://github.com/pe-st/garmin-connect-export) ☆`498`
 1. Garmin Connect IQ watch face [warmsound/crystal-face](https://github.com/warmsound/crystal-face) ☆`470`
@@ -269,11 +269,11 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 1. Convert Peloton workouts to FIT and upload [philosowaffle/peloton-to-garmin](https://github.com/philosowaffle/peloton-to-garmin) ☆`360`
 1. Creating video with telemetry overlay from GPX data [progweb/gpx2video](https://github.com/progweb/gpx2video) ☆`313`
 1. Export Mi | Xiaomi scale & Omron data to Garmin Connect [RobertWojtowicz/export2garmin](https://github.com/RobertWojtowicz/export2garmin) ☆`276`
-1. Simple garmin widget to control home assistant scenes [hatl/hasscontrol](https://github.com/hatl/hasscontrol) ☆`275`
+1. Runs Home Assistant scenes and toggles lights and switches [hatl/hasscontrol](https://github.com/hatl/hasscontrol) ☆`275`
 1. Strava and Garmin activities as GitHub-style graphs [aspain/git-sweaty](https://github.com/aspain/git-sweaty) ☆`272`
 1. Offline desktop dashboard for Garmin FIT files [arpanghosh8453/fit-dashboard](https://github.com/arpanghosh8453/fit-dashboard) ☆`246`
 1. Export Mi Scale body composition to Garmin Connect [lswiderski/mi-scale-exporter](https://github.com/lswiderski/mi-scale-exporter) ☆`245`
-1. Central app for Garmin, Suunto, and Coros data [jimmykane/quantified-self](https://github.com/jimmykane/quantified-self) ☆`240`
+1. Collects and charts Garmin, Suunto, Coros, and Wahoo data [jimmykane/quantified-self](https://github.com/jimmykane/quantified-self) ☆`240`
 1. BLE scale bridge to Connect, Strava, MQTT, and files [KristianP26/ble-scale-sync](https://github.com/KristianP26/ble-scale-sync) ☆`236`
 1. 34-segment watch face with moon, weather, and health [ludw/Segment34mkII](https://github.com/ludw/Segment34mkII) ☆`230`
 1. A FIT file parsing and decoding library written in Python3 [polyvertex/fitdecode](https://github.com/polyvertex/fitdecode) ☆`224`
@@ -285,7 +285,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 1. Garmin application for ANT+ bike lights [maca88/SmartBikeLights](https://github.com/maca88/SmartBikeLights) ☆`174`
 1. Official Garmin FIT Python SDK [garmin/fit-python-sdk](https://github.com/garmin/fit-python-sdk) ☆`173`
 1. Sync smart scale data between ecosystems [AlexxIT/SmartScaleConnect](https://github.com/AlexxIT/SmartScaleConnect) ☆`171`
-1. AI-powered Garmin training insights & coaching [leonzzz435/garmin-ai-coach](https://github.com/leonzzz435/garmin-ai-coach) ☆`157`
+1. Builds a training report and a 4-week plan from Connect [leonzzz435/garmin-ai-coach](https://github.com/leonzzz435/garmin-ai-coach) ☆`157`
 1. Defines and schedules Garmin workouts [mgifos/quick-plan](https://github.com/mgifos/quick-plan) ☆`157`
 1. Connect IQ samples and FAQ notes [Likenttt/garmin-connectiq-samples-brief-explanations](https://github.com/Likenttt/garmin-connectiq-samples-brief-explanations) ☆`144`
 1. CLI to download Connect data into local SQLite [diegoscarabelli/garmin-health-data](https://github.com/diegoscarabelli/garmin-health-data) ☆`136`
