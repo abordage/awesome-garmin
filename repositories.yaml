@@ -756,6 +756,7 @@ categories:
           - url: https://github.com/toskaw/ImageNotify
           - url: https://github.com/tumb1er/BetterBatteryWidget
           - url: https://github.com/uaraven/otpauth-ciq
+            description: "Connect IQ widget for TOTP codes"
           - url: https://github.com/valgit/WeatherWid
           - url: https://github.com/Vertumnus/garmin-ioBrokerVis
           - url: https://github.com/yamaserif/garminSmartLockApi
@@ -809,8 +810,9 @@ categories:
           - url: https://github.com/Nick2bad4u/FitFileViewer
             description: Cross-platform FIT file analyzer for Windows, Mac, Linux
           - url: https://github.com/openivity/openivity.github.io
-            description: Client-side FIT/GPX/TCX viz, edit, convert, and merge
+            description: "Edits, converts, merges FIT, GPX, and TCX in the browser"
           - url: https://github.com/polyvertex/fitdecode
+            description: "Parses and decodes FIT files in Python"
           - url: https://github.com/stadelmanma/fitparse-rs
           - url: https://github.com/Tigge/antfs-cli
           - url: https://github.com/Tigge/FIT-to-TCX
@@ -846,6 +848,7 @@ categories:
             description: "GPS log viewer and analyzer for GPX, TCX, KML, and FIT"
           - url: https://github.com/yihong0618/running_page
           - url: https://github.com/progweb/gpx2video
+            description: "Builds a video with a GPX telemetry overlay"
           - url: https://github.com/leonzzz435/garmin-ai-coach
             description: "Builds a training report and a 4-week plan from Connect"
           - url: https://github.com/Lallassu/garmin-runner
@@ -862,7 +865,9 @@ categories:
           - url: https://github.com/cyberang3l/vim-monkey-c
           - url: https://github.com/klimeryk/vim-monkey-c
           - url: https://github.com/markw65/prettier-extension-monkeyc
+            description: "Prettier extension for Monkey C in VS Code"
           - url: https://github.com/markw65/prettier-plugin-monkeyc
+            description: "Prettier plugin for Monkey C"
       - name: SDK & Tooling
         repos:
           - url: https://github.com/abs0/GarminWebRequestTest
@@ -903,6 +908,7 @@ categories:
             description: Connect IQ samples and FAQ notes
           - url: https://github.com/maca88/directive-preprocessor
           - url: https://github.com/markw65/monkeyc-optimizer
+            description: "Optimizes Monkey C projects"
           - url: https://github.com/matco/action-connectiq-tester
           - url: https://github.com/matco/connectiq-tester
             description: "Docker image with the Connect IQ SDK and simulator for tests"
