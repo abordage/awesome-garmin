@@ -25,6 +25,7 @@ categories:
     repos:
       - url: https://github.com/AldoSusanto/mHealth-Project
       - url: https://github.com/buessow/garmin
+        description: "Shows AndroidAPS glucose on Garmin watches"
       - url: https://github.com/Cougargriff/SensorTriggerIQ
       - url: https://github.com/dougw/Garmin-ExampleApp-Swift
       - url: https://github.com/garmin/connectiq-android-sdk
@@ -59,8 +60,9 @@ categories:
           - url: https://github.com/adamml/tempo-trainer
           - url: https://github.com/AlexBarinov/GarminHikeDifficulty
           - url: https://github.com/axl13/PowerAdjuster
+            description: "Adjusts live power for altitude and acclimatization"
           - url: https://github.com/Bimtino/ActivityMonitor
-            description: "Activity data field for round Garmin watches"
+            description: "Shows speed, heart rate, and cadence on fenix 3 and D2 Bravo"
           - url: https://github.com/britiger/PauseTimer-connectiq
           - url: https://github.com/britiger/PauseTimer-connectiq-cm
           - url: https://github.com/bugjam/garmin-eta
@@ -112,6 +114,7 @@ categories:
           - url: https://github.com/kopa/BikersField
           - url: https://github.com/kopa/RunnersField
           - url: https://github.com/landnavapp/LandNavApp
+            description: "Notice that LandNavApp moved to another repository"
           - url: https://github.com/larspnw/larsBikeDatafields
           - url: https://github.com/lcj2/ciq_monkeyfuel
           - url: https://github.com/Likenttt/GRun-Chinese
@@ -144,7 +147,7 @@ categories:
           - url: https://github.com/roelofk/HeartRateRunner
           - url: https://github.com/sam-dumont/connectiq-workout-datafields
           - url: https://github.com/sam-dumont/GarminGoProDatafield
-            description: "Control a GoPro from a supported Garmin device"
+            description: "Controls a GoPro 9 or newer during an activity"
           - url: https://github.com/sam-dumont/RaceWithPower
           - url: https://github.com/sam-dumont/RunPowerWorkoutNG
           - url: https://github.com/seajay/ColourHR
@@ -155,6 +158,7 @@ categories:
           - url: https://github.com/snorrehu/Connect-iQ-CGM-datafield
           - url: https://github.com/stirnim/garmin-andytimer
           - url: https://github.com/stirnim/garmin-lastsplit
+            description: "Shows the pace of the last kilometer or mile"
           - url: https://github.com/stirnim/garmin-swissgrid
           - url: https://github.com/tao-j/Keiser2Garmin
           - url: https://github.com/thisdougb/SinceStopped
@@ -243,7 +247,7 @@ categories:
             description: "GarminIQ Data Field app for using the RunWalkRun method"
           - url: https://github.com/blackshadev/wayfinder
           - url: https://github.com/blkfribourg/WheelDash
-            description: "Garmin app for Begode, Leaperkim, Kingsong, InMotion"
+            description: "PWM and battery for Begode, Leaperkim, Kingsong, and InMotion"
           - url: https://github.com/Byeongcheol-Kim/Meditate
           - url: https://github.com/calugj/anysport
           - url: https://github.com/cedric-dufour/connectiq-app-glidersk
@@ -268,7 +272,7 @@ categories:
           - url: https://github.com/eriklupander/Fenix3GolfDistance
           - url: https://github.com/flori/S2C
           - url: https://github.com/floriangeigl/Meditate
-            description: "Free Meditation & Breathwork app for Garmin watches"
+            description: "Records meditation with heart rate, HRV, stress, and breath"
           - url: https://github.com/fmercado/telemeter
           - url: https://github.com/gaetanmarti/glidator
           - url: https://github.com/gatkin/commute-tracker
@@ -294,12 +298,14 @@ categories:
           - url: https://github.com/OpenSeizureDetector/Garmin_SD
             description: Seizure detector data source for Garmin IQ watches
           - url: https://github.com/pedrorijo91/garmin-padel
+            description: "Keeps a padel score with sets, games, and tie-breaks"
           - url: https://github.com/phil-mitchell/garmin-curling
+            description: "Tracks curling ends, brush strokes, and rock split times"
           - url: https://github.com/pintail105/SailingTools
           - url: https://github.com/pukao/GarminSailing
           - url: https://github.com/quickdk/uPaddle
           - url: https://github.com/rexMingla/low-battery-mode
-            description: "Garmin Connect Monkey C Application for lower battery mode"
+            description: "Records long activities on fewer screens to save battery"
           - url: https://github.com/rgrellmann/connectiq-bergsteigen-app
           - url: https://github.com/rjmccann101/MBO
           - url: https://github.com/rxkaminski/Garmin-SportTimerHR
@@ -319,6 +325,7 @@ categories:
           - url: https://github.com/vtrifonov-esfiddle/Meditate
           - url: https://github.com/vtrifonov-esfiddle/TestHrv
           - url: https://github.com/werkkrew/ciq-hiit-tracker
+            description: "Unofficial Orange Theory-style workout display"
           - url: https://github.com/werkkrew/ciq-orange-theory
           - url: https://github.com/xtruan/TempoBPM
           - url: https://github.com/xtruan/WorkoutTimer
@@ -403,6 +410,7 @@ categories:
           - url: https://github.com/YoungChulDK/CryptoPricesGarmin
           - url: https://github.com/ZachXu/NextMatchReminder
           - url: https://github.com/zetxek/garmin-qr
+            description: "Generates QR codes and barcodes on the watch"
       - name: Watch Faces
         repos:
           - url: https://github.com/30Wedge/SwagginNumerals
@@ -453,6 +461,7 @@ categories:
           - url: https://github.com/DenysTT/Garmin_BackToTheFuture_WatchFace
           - url: https://github.com/derbartigelady/Tac
           - url: https://github.com/dev-whiterice/Essence
+            description: "Battery-friendly digital watch face with eight data fields"
           - url: https://github.com/deviammx/dexli-watchface
           - url: https://github.com/dimasmith/binary-clock
           - url: https://github.com/dmllr/vaguetime-watch-face
@@ -480,6 +489,7 @@ categories:
           - url: https://github.com/funix83/Funix-Watch
           - url: https://github.com/groovc/connectiq-watch-faces
           - url: https://github.com/Gumix/garmin-watchfaces
+            description: "IV-22 vacuum fluorescent watch faces in three sizes"
           - url: https://github.com/HanSolo/digital
           - url: https://github.com/HanSolo/digital5
           - url: https://github.com/hiddewie/garmin-watch-face
@@ -628,6 +638,7 @@ categories:
             description: "Watch faces listed on the Connect IQ store"
           - url: https://github.com/vmaywood/Garmin-Watch-Faces
           - url: https://github.com/voseldop/timeless
+            description: "Fenix Chronos watch face with weather, wind, and heart rate"
           - url: https://github.com/warmsound/crystal-face
           - url: https://github.com/WHalford/WHatch4Me
           - url: https://github.com/willful-it/cara-one
@@ -642,6 +653,7 @@ categories:
         repos:
           - url: https://github.com/11samype/CIQBitcoinWidget
           - url: https://github.com/ad220/gopro-remote-connectiq
+            description: "Controls a BLE GoPro from a Connect IQ widget"
           - url: https://github.com/admsteck/ConnectIQ
           - url: https://github.com/aleung/ciq-sensorhistory
           - url: https://github.com/aleung/ConnectIQ-LogIt
@@ -649,6 +661,7 @@ categories:
           - url: https://github.com/aronsommer/WebRequestGlance-Widget
           - url: https://github.com/aronsommer/WebRequestMultiple-Widget
           - url: https://github.com/arsfabula/Insta360-Remote-CIQ
+            description: "Early Bluetooth remote for the Insta360 One R"
           - url: https://github.com/ascending-edge/garmin-tally
           - url: https://github.com/bbary/book_read_counters
           - url: https://github.com/bbary/counters
@@ -679,6 +692,7 @@ categories:
           - url: https://github.com/fabrikant/LetMeIn
           - url: https://github.com/fabrikant/SensorHistoryWidget
           - url: https://github.com/felwal/avganar
+            description: "Shows nearby Stockholm transit stops and departures"
           - url: https://github.com/fhdeutschmann/ZuluTime
           - url: https://github.com/frontdevops/garmin-widget-battery
           - url: https://github.com/gcaufield/TogglIQ
@@ -727,6 +741,7 @@ categories:
           - url: https://github.com/pedlarstudios/WordOfTheDay
           - url: https://github.com/PlanetTeamSpeakk/UC-Widget
           - url: https://github.com/pyrob2142/FastingWidget
+            description: "Tracks a fast, the time left, and estimated calories"
           - url: https://github.com/serhuz/CryptoMarket
           - url: https://github.com/sigsegvat/connectIqIotButton
           - url: https://github.com/simonl-ciq/AltitudeWidget
@@ -794,7 +809,7 @@ categories:
             description: "Converts FIT files to text and repairs damaged ones"
           - url: https://github.com/garmin/fit-swift-sdk
           - url: https://github.com/hacdias/flowfit
-            description: "Turn FIT files generated by Bosch's eBike Flow app into a valid FIT file"
+            description: "Cleans Bosch Flow FIT files so other apps can import them"
           - url: https://github.com/jat255/Fit-File-Faker
             description: Edit and upload virtual-cycling FIT files to Connect
           - url: https://github.com/jmackie/garminfit
@@ -852,7 +867,7 @@ categories:
           - url: https://github.com/leonzzz435/garmin-ai-coach
             description: "Builds a training report and a 4-week plan from Connect"
           - url: https://github.com/Lallassu/garmin-runner
-            description: Treadmill YouTube runs synced to a Garmin watch over Bluetooth
+            description: "Plays a treadmill video at the pace streamed by the watch"
   - name: Developer Tools
     subcategories:
       - name: Editors & LSP
@@ -878,7 +893,7 @@ categories:
             description: "GitHub Action that exports a Connect IQ app"
           - url: https://github.com/bombsimon/garmin-screenshot
           - url: https://github.com/bombsimon/monkey-c-rs
-            description: "Monkey C linter, formatter, and coverage tools"
+            description: "Monkey C linter, formatter, language server, and coverage"
           - url: https://github.com/cedric-dufour/connectiq-app-rawlogger
           - url: https://github.com/cjsmith/react-native-connect-iq-mobile-sdk
           - url: https://github.com/creacominc/connectiq-PowerFieldTests
@@ -886,7 +901,7 @@ categories:
           - url: https://github.com/cyberang3l/GarminMonkeyCBoilerPlate
           - url: https://github.com/cyberang3l/GarminSettingsFileParser
           - url: https://github.com/DavidBaddeley/connectiq-tester
-            description: "Docker image that builds a Connect IQ app"
+            description: "Fork that screenshots a Connect IQ app on every device"
           - url: https://github.com/douglasr/connectiq-samples
           - url: https://github.com/ekutter/CIQTest
           - url: https://github.com/flocsy/garmin-dev-tools
@@ -916,6 +931,7 @@ categories:
           - url: https://github.com/Peterdedecker/connectiq
           - url: https://github.com/pzl/ciqdb
           - url: https://github.com/semolina-solutions/rules_ciq
+            description: "Bazel rules to build, simulate, and test Connect IQ apps"
           - url: https://github.com/sunpazed/garmin-complicate
           - url: https://github.com/sunpazed/garmin-complicate-circle
           - url: https://github.com/sunpazed/garmin-tilemapper
@@ -927,29 +943,31 @@ categories:
       - name: Scales
         repos:
           - url: https://github.com/AlexxIT/SmartScaleConnect
-            description: Sync smart scale data between ecosystems
+            description: "Moves scale data between Garmin, Xiaomi, Zepp, and files"
           - url: https://github.com/jaroslawhartman/withings-sync
             description: "Syncs Withings weight and blood pressure to Connect"
           - url: https://github.com/KristianP26/ble-scale-sync
             description: BLE scale bridge to Connect, Strava, MQTT, and files
           - url: https://github.com/lswiderski/mi-scale-exporter
-            description: Export Mi Scale body composition to Garmin Connect
+            description: "Exports Mi Scale body composition to Connect"
           - url: https://github.com/lswiderski/WebBodyComposition
           - url: https://github.com/RobertWojtowicz/export2garmin
+            description: "Syncs Xiaomi scale and Omron blood pressure to Connect"
           - url: https://github.com/sodelalbert/Withings2Garmin
-            description: Sync Withings scale weight to Garmin Connect
+            description: "Syncs Withings weight, body composition, and blood pressure"
       - name: Smart Home
         repos:
           - url: https://github.com/cyberjunky/home-assistant-garmin_connect
-            description: Garmin Connect data in Home Assistant
+            description: "Home Assistant sensors and uploads for Connect"
       - name: Sync
         repos:
           - url: https://github.com/alex-hhh/PiFitSync
+            description: "Syncs FIT files from a Garmin watch to a Raspberry Pi"
           - url: https://github.com/chloevoyer/garmin-to-notion
           - url: https://github.com/drkostas/hevy2garmin
             description: Sync Hevy workouts, sets, and HR to Garmin Connect
           - url: https://github.com/endurain-project/endurain
-            description: Self-hosted fitness tracker with full data control
+            description: "Self-hosted fitness tracker focused on privacy"
           - url: https://github.com/finbar-curtin/GRIB-via-inReach
           - url: https://github.com/fulippo/share-your-garmin-workout
             description: Chrome extension to share Garmin Connect workouts
@@ -958,6 +976,7 @@ categories:
           - url: https://github.com/jamiemitchellconsultants/RouteTimer
             description: "Predicts cycling route times from your own power"
           - url: https://github.com/mgifos/quick-plan
+            description: "Defines and schedules Connect workouts from a short notation"
           - url: https://github.com/Nick-W/InreachIPC
           - url: https://github.com/OpenGIS/Inreach-Mapshare
           - url: https://github.com/philosowaffle/peloton-to-garmin
@@ -967,17 +986,20 @@ categories:
           - url: https://github.com/snstac/inrcot
           - url: https://github.com/sydspost/Garmin-Connect-Workout-and-Schedule-creator
           - url: https://github.com/JayQueue/MyWhoosh2Garmin
+            description: "Fixes MyWhoosh FIT files and uploads them to Connect"
   - name: MCP Servers
     repos:
       - url: https://github.com/eddmann/garmin-connect-mcp
         description: MCP for Connect activities, health, sleep, and training
       - url: https://github.com/etweisberg/garmin-connect-mcp
+        description: "Connect MCP that signs in through a browser"
       - url: https://github.com/matin/garth-mcp-server
       - url: https://github.com/Nicolasvegam/garmin-connect-mcp
         description: MCP with 61 Garmin Connect health and fitness tools
       - url: https://github.com/nrvim/garmin-givemydata
         description: Local SQLite archive of Connect data with MCP
       - url: https://github.com/Taxuspt/garmin_mcp
+        description: "MCP that reads and edits Connect activities and health"
       - url: https://github.com/Wewoc/Garmin_Local_Archive
         description: Local-first Windows archive of Connect health data
       - url: https://github.com/anup-shesh/garmin-local-mcp
