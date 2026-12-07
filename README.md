@@ -13,6 +13,9 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 
 **Daily process:** Merge community PRs -> Scan repos -> Filter stale projects -> Recalculate scores -> Rebuild list
 
+<details>
+<summary>Contents</summary>
+
 - [API Clients](#api-clients)
 - [Companion & Mobile SDK](#companion--mobile-sdk)
 - [Connect IQ](#connect-iq)
@@ -36,6 +39,8 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
   - [Smart Home](#integrations--smart-home)
   - [Sync](#integrations--sync)
 - [MCP Servers](#mcp-servers)
+
+</details>
 
 
 ## API Clients
@@ -299,10 +304,11 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 
 ---
 
-## 🌱 37 rising
+## 🌱 38 rising
 
 > Updated in the last two months, and still under the star threshold. Newest first.
 
+1. [Lallassu/garmin-runner](https://github.com/Lallassu/garmin-runner) — Treadmill YouTube runs synced to a Garmin watch over Bluetooth ☆`4`
 1. [mikeller/garmin-christchurch-bus-widget](https://github.com/mikeller/garmin-christchurch-bus-widget) — Bus departures in Christchurch on a Garmin watch ☆`6`
 1. [arsfabula/Insta360-Remote-CIQ](https://github.com/arsfabula/Insta360-Remote-CIQ) — Garmin Connect IQ Remote for Insta360 Cameras ☆`15`
 1. [Norulab/phosphore-connect-iq](https://github.com/Norulab/phosphore-connect-iq) — Digital watch face with a time-driven Lissajous curve ☆`0`
