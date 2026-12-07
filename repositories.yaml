@@ -12,11 +12,13 @@ categories:
       - url: https://github.com/cyberjunky/python-garminconnect
         description: Python 3 wrapper to read and write Garmin Connect
       - url: https://github.com/lswiderski/yet-another-garmin-connect-client
+        description: "Uploads FIT activities to Garmin Connect"
       - url: https://github.com/matin/garth
       - url: https://github.com/mkuthan/garmin-workouts
       - url: https://github.com/Pythe1337N/garmin-connect
         description: JavaScript client to get or set Garmin Connect data
       - url: https://github.com/sealbro/dotnet.garmin.connect
+        description: ".NET client for Connect activity and health"
       - url: https://github.com/garmin/connect-personal-api-python
         description: "Python client and CLI for Garmin Connect"
   - name: Companion & Mobile SDK
@@ -37,6 +39,7 @@ categories:
       - url: https://github.com/MatyasKriz/ios-connect-iq-comms
         description: Two-way iOS companion and Connect IQ sample
       - url: https://github.com/pauljohnston2025/breadcrumb-mobile
+        description: "Sends GPX routes to the breadcrumb watch app"
       - url: https://github.com/robertmpowell/OBD2Reader
       - url: https://github.com/starryalley/Unquestionify-android
       - url: https://github.com/TDF-PL/TAKWatch
@@ -52,6 +55,7 @@ categories:
       - name: Data Fields
         repos:
           - url: https://github.com/ActiveLook/Garmin-Datafield-sample-code
+            description: "Shows live workout metrics in ActiveLook glasses"
           - url: https://github.com/adamml/tempo-trainer
           - url: https://github.com/AlexBarinov/GarminHikeDifficulty
           - url: https://github.com/axl13/PowerAdjuster
@@ -248,6 +252,7 @@ categories:
           - url: https://github.com/chakflying/flight-watcher
           - url: https://github.com/chakflying/hkoradar
           - url: https://github.com/chanezgr/IQwprimebal
+            description: "Cycling data field that shows W-prime balance"
           - url: https://github.com/Cybermite/GolfApp
           - url: https://github.com/danielsiwiec/fitnessTimer
           - url: https://github.com/danielsiwiec/tabataTimer
@@ -318,6 +323,7 @@ categories:
           - url: https://github.com/xtruan/TempoBPM
           - url: https://github.com/xtruan/WorkoutTimer
           - url: https://github.com/ydutertre/myvario
+            description: "Variometer and live tracker for free flight"
           - url: https://github.com/ydutertre/myvariolite
           - url: https://github.com/zbraniecki/ultitimer
           - url: https://github.com/zlelik/ConnectIqSailingApp
@@ -419,11 +425,13 @@ categories:
           - url: https://github.com/berryk/ConnectIQ-WorldTime-Face
           - url: https://github.com/bhugh/ElegantAnalog-Watchface
           - url: https://github.com/blotspot/garmin-watchface-protomolecule
+            description: "Expanse-style watch face with broken letters"
           - url: https://github.com/bodnar13/JBWatch
           - url: https://github.com/bodyazn/COVID19WF
           - url: https://github.com/BodyFatControl/garmin_watchface
           - url: https://github.com/bombsimon/garmin-seaside
           - url: https://github.com/causeri3/fine-o-clock
+            description: "This is Fine watch face that animates with stress"
           - url: https://github.com/cekeller6121/Garmin-Watchface
           - url: https://github.com/chakflying/tactix-fenix
           - url: https://github.com/Chemaclass/BinaryWatchFace
@@ -513,6 +521,7 @@ categories:
           - url: https://github.com/lanker/wf01
           - url: https://github.com/laurencee9/Watch-Face-Garmin
           - url: https://github.com/Laverlin/Yet-Another-WatchFace
+            description: "Watch face with weather, a second zone, and rates"
           - url: https://github.com/lcj2/ciq_binarywatch
           - url: https://github.com/ldscavo/fitface
           - url: https://github.com/le-cds/connectiq-faceymcwatchface
@@ -534,6 +543,7 @@ categories:
           - url: https://github.com/MrJacquers/GarminBlendWatchFace
           - url: https://github.com/mrmarbury/garmin_mnmlst_watchface
           - url: https://github.com/myneur/late
+            description: "Watch face with calendar and a 24-hour forecast"
           - url: https://github.com/NickSteen/BYOD-Watchface
           - url: https://github.com/nicolas-gte/RetroFace
           - url: https://github.com/nldroid/Spotlight
@@ -560,6 +570,7 @@ categories:
           - url: https://github.com/rain-dl/DayRound
           - url: https://github.com/RyanDam/Infocal
           - url: https://github.com/samuelmr/garmin-abouttime
+            description: "Watch face that says the time in many dialects"
           - url: https://github.com/SarahBass/BanjoGarmin
           - url: https://github.com/SarahBass/BeachKittyGarmin
           - url: https://github.com/SarahBass/BeetleJuice
@@ -607,13 +618,14 @@ categories:
           - url: https://github.com/sunpazed/garmin-vangogh
           - url: https://github.com/sura0111/GarminWatchFaceSuccessCircle
           - url: https://github.com/SylvainGa/crystal-face
+            description: "Crystal watch face fork with a Tesla battery"
           - url: https://github.com/thekr1s/garmin_wordclock
           - url: https://github.com/tomfogg/garmin-roundedtext
           - url: https://github.com/ToryStark/connect-iq
           - url: https://github.com/tumb1er/ElPrimero
           - url: https://github.com/usernzb/ActiAnalog3
           - url: https://github.com/victorpaul/garmin-watchFace
-            description: Watch face with stats plus phone battery
+            description: "Watch faces listed on the Connect IQ store"
           - url: https://github.com/vmaywood/Garmin-Watch-Faces
           - url: https://github.com/voseldop/timeless
           - url: https://github.com/warmsound/crystal-face
