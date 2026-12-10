@@ -4,7 +4,7 @@
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-garmin?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-123-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-garmin?color=blue)](https://github.com/abordage/awesome-garmin/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-34,179-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-34,181-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-garmin)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -45,8 +45,8 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 
 ## API Clients
 
-- Python 3 wrapper to read and write Garmin Connect [cyberjunky/python-garminconnect](https://github.com/cyberjunky/python-garminconnect) ☆`3,315`
-- Python client and CLI for Garmin Connect [garmin/connect-personal-api-python](https://github.com/garmin/connect-personal-api-python) ☆`134`
+- Python 3 wrapper to read and write Garmin Connect [cyberjunky/python-garminconnect](https://github.com/cyberjunky/python-garminconnect) ☆`3,316`
+- Python client and CLI for Garmin Connect [garmin/connect-personal-api-python](https://github.com/garmin/connect-personal-api-python) ☆`135`
 - Command line tool for managing Garmin workouts. [mkuthan/garmin-workouts](https://github.com/mkuthan/garmin-workouts) ☆`128`
 - .NET client for Connect activity and health [sealbro/dotnet.garmin.connect](https://github.com/sealbro/dotnet.garmin.connect) ☆`46`
 - Uploads FIT activities to Garmin Connect [lswiderski/yet-another-garmin-connect-client](https://github.com/lswiderski/yet-another-garmin-connect-client) ☆`45`
@@ -255,7 +255,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 1. Make your own running home page [yihong0618/running_page](https://github.com/yihong0618/running_page) ☆`4,590`
 1. Fetch Connect health data into InfluxDB and Grafana [arpanghosh8453/garmin-grafana](https://github.com/arpanghosh8453/garmin-grafana) ☆`3,573`
 1. Parse Connect, FIT, Fitbit, and MS Health into SQLite [tcgoetz/GarminDB](https://github.com/tcgoetz/GarminDB) ☆`3,371`
-1. Python 3 wrapper to read and write Garmin Connect [cyberjunky/python-garminconnect](https://github.com/cyberjunky/python-garminconnect) ☆`3,315`
+1. Python 3 wrapper to read and write Garmin Connect [cyberjunky/python-garminconnect](https://github.com/cyberjunky/python-garminconnect) ☆`3,316`
 1. Self-hosted fitness tracker focused on privacy [endurain-project/endurain](https://github.com/endurain-project/endurain) ☆`2,447`
 1. MCP that reads and edits Connect activities and health [Taxuspt/garmin_mcp](https://github.com/Taxuspt/garmin_mcp) ☆`1,612`
 1. GPS log viewer and analyzer for GPX, TCX, KML, and FIT [tumic0/GPXSee](https://github.com/tumic0/GPXSee) ☆`1,272`
@@ -291,7 +291,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 1. Defines and schedules Connect workouts from a short notation [mgifos/quick-plan](https://github.com/mgifos/quick-plan) ☆`157`
 1. Connect IQ samples and FAQ notes [Likenttt/garmin-connectiq-samples-brief-explanations](https://github.com/Likenttt/garmin-connectiq-samples-brief-explanations) ☆`145`
 1. CLI to download Connect data into local SQLite [diegoscarabelli/garmin-health-data](https://github.com/diegoscarabelli/garmin-health-data) ☆`137`
-1. Python client and CLI for Garmin Connect [garmin/connect-personal-api-python](https://github.com/garmin/connect-personal-api-python) ☆`134`
+1. Python client and CLI for Garmin Connect [garmin/connect-personal-api-python](https://github.com/garmin/connect-personal-api-python) ☆`135`
 1. Fixes MyWhoosh FIT files and uploads them to Connect [JayQueue/MyWhoosh2Garmin](https://github.com/JayQueue/MyWhoosh2Garmin) ☆`131`
 1. Command line tool for managing Garmin workouts. [mkuthan/garmin-workouts](https://github.com/mkuthan/garmin-workouts) ☆`128`
 1. Configurable Garmin Watch datafield [gcormier9/GRun](https://github.com/gcormier9/GRun) ☆`123`
@@ -310,6 +310,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 
 > Updated in the last two months, and still under the star threshold. Newest first.
 
+1. PWM and battery for Begode, Leaperkim, Kingsong, and InMotion [blkfribourg/WheelDash](https://github.com/blkfribourg/WheelDash) ☆`7`
 1. Monkey C linter, formatter, language server, and coverage [bombsimon/monkey-c-rs](https://github.com/bombsimon/monkey-c-rs) ☆`6`
 1. Bus departures in Christchurch on a Garmin watch [mikeller/garmin-christchurch-bus-widget](https://github.com/mikeller/garmin-christchurch-bus-widget) ☆`6`
 1. Dive-site weather on a Garmin watch [mikeller/garmin-divesite-weather-widget](https://github.com/mikeller/garmin-divesite-weather-widget) ☆`3`
@@ -339,7 +340,6 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 1. Notice that LandNavApp moved to another repository [landnavapp/landnavapp](https://github.com/landnavapp/landnavapp) ☆`0`
 1. Unofficial Orange Theory-style workout display [werkkrew/ciq-hiit-tracker](https://github.com/werkkrew/ciq-hiit-tracker) ☆`9`
 1. GitHub Action that exports a Connect IQ app [blackshadev/garmin-connectiq-release-action](https://github.com/blackshadev/garmin-connectiq-release-action) ☆`3`
-1. PWM and battery for Begode, Leaperkim, Kingsong, and InMotion [blkfribourg/WheelDash](https://github.com/blkfribourg/WheelDash) ☆`7`
 1. Adjusts live power for altitude and acclimatization [axl13/PowerAdjuster](https://github.com/axl13/PowerAdjuster) ☆`3`
 1. Tracks a fast, the time left, and estimated calories [pyrob2142/FastingWidget](https://github.com/pyrob2142/FastingWidget) ☆`7`
 1. Battery-friendly digital watch face with eight data fields [dev-whiterice/Essence](https://github.com/dev-whiterice/Essence) ☆`6`
