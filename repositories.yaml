@@ -351,8 +351,6 @@ categories:
           - url: https://github.com/brandon-rhodes/brandon-garmin
           - url: https://github.com/capoaira/Timer_Garmin_Connect_IQ
           - url: https://github.com/CernovApps/rubik-watch-timer
-          - url: https://github.com/ch1bo/garmin-otp-authenticator
-            description: HOTP, TOTP, and Steam Guard widget for Connect IQ
           - url: https://github.com/csekri/fenix-calculator
           - url: https://github.com/danielsiwiec/waypoints-app
           - url: https://github.com/derjust/sos-now
@@ -778,6 +776,8 @@ categories:
           - url: https://github.com/YoungChulDK/GarminCryptoPrices
           - url: https://github.com/zivke/SimpTemp
           - url: https://github.com/zmullett/connectiq-sonos
+          - url: https://github.com/ch1bo/garmin-otp-authenticator
+            description: HOTP, TOTP, and Steam Guard widget for Connect IQ
   - name: Data
     subcategories:
       - name: Export & Backup
@@ -957,8 +957,6 @@ categories:
             description: "Syncs Withings weight, body composition, and blood pressure"
       - name: Smart Home
         repos:
-          - url: https://github.com/cyberjunky/home-assistant-garmin_connect
-            description: "Home Assistant sensors and uploads for Connect"
       - name: Sync
         repos:
           - url: https://github.com/alex-hhh/PiFitSync
@@ -987,6 +985,8 @@ categories:
           - url: https://github.com/sydspost/Garmin-Connect-Workout-and-Schedule-creator
           - url: https://github.com/JayQueue/MyWhoosh2Garmin
             description: "Fixes MyWhoosh FIT files and uploads them to Connect"
+          - url: https://github.com/cyberjunky/home-assistant-garmin_connect
+            description: "Home Assistant sensors and uploads for Connect"
   - name: MCP Servers
     repos:
       - url: https://github.com/eddmann/garmin-connect-mcp
