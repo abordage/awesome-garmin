@@ -896,7 +896,7 @@ categories:
           - url: https://github.com/creacominc/connectiq-PowerFieldTests
           - url: https://github.com/cyberang3l/GarminMonkeyCBoilerPlate
           - url: https://github.com/DavidBaddeley/connectiq-tester
-            description: "Fork that screenshots a Connect IQ app on every device"
+            description: "Screenshots a Connect IQ app on every device"
           - url: https://github.com/douglasr/connectiq-samples
           - url: https://github.com/ekutter/CIQTest
           - url: https://github.com/flocsy/VibraTest
