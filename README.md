@@ -21,8 +21,10 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 - [Connect IQ](#connect-iq)
   - [Data Fields](#connect-iq--data-fields)
   - [Games](#connect-iq--games)
+  - [Sailing](#connect-iq--sailing)
   - [Smart Home](#connect-iq--smart-home)
   - [Sports & Workouts](#connect-iq--sports--workouts)
+  - [Timers](#connect-iq--timers)
   - [Utilities](#connect-iq--utilities)
   - [Watch Faces](#connect-iq--watch-faces)
   - [Widgets](#connect-iq--widgets)
@@ -33,6 +35,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
   - [Visualization](#data--visualization)
 - [Developer Tools](#developer-tools)
   - [Editors & LSP](#developer-tools--editors--lsp)
+  - [Samples](#developer-tools--samples)
   - [SDK & Tooling](#developer-tools--sdk--tooling)
 - [Integrations](#integrations)
   - [Scales](#integrations--scales)
@@ -82,6 +85,11 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 
 - Tamagotchi Gen 1 Emulator for Garmin Instinct 3. [Gualor/garmin-gotchi](https://github.com/Gualor/garmin-gotchi) ☆`18`
 
+<a id="connect-iq--sailing"></a>
+**Sailing**
+
+- Sailing app with knots, heading, and race countdown [dmrrlc/connectiq-sailing](https://github.com/dmrrlc/connectiq-sailing) ☆`37`
+
 <a id="connect-iq--smart-home"></a>
 **Smart Home**
 
@@ -92,11 +100,14 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 
 - Varia radar vehicle counting on Connect IQ [kartoone/mybiketraffic](https://github.com/kartoone/mybiketraffic) ☆`66`
 - Variometer and live tracker for free flight [ydutertre/myvario](https://github.com/ydutertre/myvario) ☆`38`
-- Sailing app with knots, heading, and race countdown [dmrrlc/connectiq-sailing](https://github.com/dmrrlc/connectiq-sailing) ☆`37`
 - Badminton application for Garmin watches [matco/badminton](https://github.com/matco/badminton) ☆`37`
 - Track navigation for Garmin watches [andan67/wormnav](https://github.com/andan67/wormnav) ☆`17`
 - Cycling data field that shows W-prime balance [chanezgr/IQwprimebal](https://github.com/chanezgr/IQwprimebal) ☆`22`
 - Seizure detector data source for Garmin IQ watches [OpenSeizureDetector/Garmin_SD](https://github.com/OpenSeizureDetector/Garmin_SD) ☆`16`
+
+<a id="connect-iq--timers"></a>
+**Timers**
+
 - Contrast shower timer app for Garmin watches [aiMonster/Garmin-Contrast-Shower](https://github.com/aiMonster/Garmin-Contrast-Shower) ☆`20`
 
 <a id="connect-iq--utilities"></a>
@@ -197,11 +208,15 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 - Prettier extension for Monkey C in VS Code [markw65/prettier-extension-monkeyc](https://github.com/markw65/prettier-extension-monkeyc) ☆`19`
 - Prettier plugin for Monkey C [markw65/prettier-plugin-monkeyc](https://github.com/markw65/prettier-plugin-monkeyc) ☆`18`
 
-<a id="developer-tools--sdk--tooling"></a>
-**SDK & Tooling**
+<a id="developer-tools--samples"></a>
+**Samples**
 
 - Official Connect IQ examples and Monkey Barrel libraries [garmin/connectiq-apps](https://github.com/garmin/connectiq-apps) ☆`599`
 - Connect IQ samples and FAQ notes [Likenttt/garmin-connectiq-samples-brief-explanations](https://github.com/Likenttt/garmin-connectiq-samples-brief-explanations) ☆`145`
+
+<a id="developer-tools--sdk--tooling"></a>
+**SDK & Tooling**
+
 - Garmin's Connect IQ SDK Manager as an AppImage [pcolby/connectiq-sdk-manager](https://github.com/pcolby/connectiq-sdk-manager) ☆`49`
 - Shell scripts that list Connect IQ devices and SDKs [flocsy/garmin-dev-tools](https://github.com/flocsy/garmin-dev-tools) ☆`25`
 - Optimizes Monkey C projects [markw65/monkeyc-optimizer](https://github.com/markw65/monkeyc-optimizer) ☆`19`
@@ -301,7 +316,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 
 ---
 
-## 🌱 34 rising
+## 🌱 35 rising
 
 > Updated in the last two months, and still under the star threshold. Newest first.
 
@@ -332,6 +347,7 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 1. Tracks curling ends, brush strokes, and rock split times [phil-mitchell/garmin-curling](https://github.com/phil-mitchell/garmin-curling) ☆`1`
 1. Records long activities on fewer screens to save battery [rexMingla/low-battery-mode](https://github.com/rexMingla/low-battery-mode) ☆`2`
 1. Cleans Bosch Flow FIT files so other apps can import them [hacdias/flowfit](https://github.com/hacdias/flowfit) ☆`5`
+1. Sets a land-nav course of random points and beeps on arrival [ikelw2/LandNavApp](https://github.com/ikelw2/LandNavApp) ☆`8`
 1. Unofficial Orange Theory-style workout display [werkkrew/ciq-hiit-tracker](https://github.com/werkkrew/ciq-hiit-tracker) ☆`9`
 1. GitHub Action that exports a Connect IQ app [blackshadev/garmin-connectiq-release-action](https://github.com/blackshadev/garmin-connectiq-release-action) ☆`3`
 1. Adjusts live power for altitude and acclimatization [axl13/PowerAdjuster](https://github.com/axl13/PowerAdjuster) ☆`3`
