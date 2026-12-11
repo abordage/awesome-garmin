@@ -955,8 +955,6 @@ categories:
             description: "Syncs Xiaomi scale and Omron blood pressure to Connect"
           - url: https://github.com/sodelalbert/Withings2Garmin
             description: "Syncs Withings weight, body composition, and blood pressure"
-      - name: Smart Home
-        repos:
       - name: Sync
         repos:
           - url: https://github.com/alex-hhh/PiFitSync
