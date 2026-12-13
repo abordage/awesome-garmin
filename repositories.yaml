@@ -60,7 +60,6 @@ categories:
           - url: https://github.com/serhuz/CryptoMarket
           - url: https://github.com/YoungChulDK/GarminCryptoPrices
           - url: https://github.com/iuliux/BitcoinWatcher
-          - url: https://github.com/YoungChulDK/CryptoPricesGarmin
       - name: Data Fields
         repos:
           - url: https://github.com/ActiveLook/Garmin-Datafield-sample-code
@@ -90,7 +89,6 @@ categories:
           - url: https://github.com/dodor84/data-field
           - url: https://github.com/dyuri/garmin-repafield
           - url: https://github.com/ebolefeysot/CIQ_InstantPcMAS
-          - url: https://github.com/ebolefeysot/CIQ_PcvVo2max
           - url: https://github.com/ebottacin/OmniBikeField
           - url: https://github.com/evilwombat/HikeFieldv2
             description: "Hiking data field for Garmin smartwatches"
@@ -333,7 +331,6 @@ categories:
           - url: https://github.com/vtrifonov-esfiddle/TestHrv
           - url: https://github.com/werkkrew/ciq-hiit-tracker
             description: "Unofficial Orange Theory-style workout display"
-          - url: https://github.com/werkkrew/ciq-orange-theory
           - url: https://github.com/xtruan/TempoBPM
           - url: https://github.com/xtruan/WorkoutTimer
           - url: https://github.com/ydutertre/myvario
@@ -388,7 +385,7 @@ categories:
           - url: https://github.com/kolitiri/garmin-myBus-app
           - url: https://github.com/mikkosh/DogTracker
           - url: https://github.com/mrohmer/CockpitOnlineGarminClient
-          - url: https://github.com/n-lahmi/GarminCallControls
+          - url: https://github.com/n-lahmi/GarminCallControls-ConnectIQ
           - url: https://github.com/nubissurveying/Garmin_vivoactiveHR
           - url: https://github.com/pchng/connect-iq-totp
           - url: https://github.com/pukao/GarminEmergencyContact
@@ -422,7 +419,6 @@ categories:
       - name: Watch Faces
         repos:
           - url: https://github.com/30Wedge/SwagginNumerals
-          - url: https://github.com/adamdanielczyk/garmin-mini-chrono
           - url: https://github.com/ahuggel/SwissRailwayClock
             description: "Analog Swiss railway clock watch face"
           - url: https://github.com/akendrick451/AKInstinctQuotesStatsMoveBar
@@ -528,7 +524,7 @@ categories:
           - url: https://github.com/JoopVerdoorn/DU8-10c3
           - url: https://github.com/JoshuaTheMiller/Multivision-Watch
           - url: https://github.com/jpg63/crystal-face-jpg63
-          - url: https://github.com/jrhahn/daytimeWatchFace
+          - url: https://github.com/jrhahn/garmin_daytime_watchface
           - url: https://github.com/kelnage/digital-simplicity
           - url: https://github.com/kevin940726/shy-watch-face
           - url: https://github.com/kevinboone/BAWF
@@ -549,7 +545,7 @@ categories:
             description: "34-segment watch face with moon, weather, and health"
           - url: https://github.com/lukaszgruca/SilverWatchFace
           - url: https://github.com/macherel/DaylightWF
-          - url: https://github.com/mannyray/StressWatchFace
+          - url: https://github.com/mannyray/HeartGraphWatchFace
           - url: https://github.com/markdotai/m1
           - url: https://github.com/markdotai/m2
           - url: https://github.com/matei-tm/garmin-m8m
@@ -701,7 +697,7 @@ categories:
           - url: https://github.com/felwal/avganar
             description: "Shows nearby Stockholm transit stops and departures"
           - url: https://github.com/fhdeutschmann/ZuluTime
-          - url: https://github.com/frontdevops/garmin-widget-battery
+          - url: https://github.com/cvindex/garmin-widget-battery
           - url: https://github.com/gcaufield/TogglIQ
           - url: https://github.com/geel97/dcc-connectiq
           - url: https://github.com/GuMiner/garmin-JustOneButton
@@ -731,7 +727,7 @@ categories:
           - url: https://github.com/Marios007/WoP
             description: "Garmin widget for the current pregnancy week and trimester"
           - url: https://github.com/markwmuller/PregnancyWidget
-          - url: https://github.com/METIQ-Solutions/evccg
+          - url: https://github.com/METIQ-Solutions/evcc-garmin
             description: "Garmin widget for evcc solar-powered EV charging"
           - url: https://github.com/mettyw/activity_view
           - url: https://github.com/miharekar/ForecastLine
@@ -740,7 +736,7 @@ categories:
           - url: https://github.com/mikeller/garmin-divesite-weather-widget
             description: "Dive-site weather on a Garmin watch"
           - url: https://github.com/mriscott/GarminRings
-          - url: https://github.com/natabat/FertiliQ
+          - url: https://github.com/natabat/FertiliQ_old
           - url: https://github.com/okdar/lostandfound
           - url: https://github.com/openhab/openhab-garmin
             description: "Garmin widget for an openHAB home-automation server"
@@ -987,7 +983,6 @@ categories:
             description: "Convert Peloton workouts to FIT and upload"
           - url: https://github.com/simonepri/fitbit2garmin
             description: "Export Fitbit body, activity, and GPS for Connect"
-          - url: https://github.com/snstac/inrcot
           - url: https://github.com/sydspost/Garmin-Connect-Workout-and-Schedule-creator
           - url: https://github.com/JayQueue/MyWhoosh2Garmin
             description: "Fixes MyWhoosh FIT files and uploads them to Connect"
