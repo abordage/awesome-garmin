@@ -66,6 +66,7 @@ categories:
             description: "Shows live workout metrics in ActiveLook glasses"
           - url: https://github.com/adamml/tempo-trainer
           - url: https://github.com/AlexBarinov/GarminHikeDifficulty
+            description: "Scores hike difficulty from distance and elevation gain"
           - url: https://github.com/axl13/PowerAdjuster
             description: "Adjusts live power for altitude and acclimatization"
           - url: https://github.com/Bimtino/ActivityMonitor
@@ -108,6 +109,7 @@ categories:
           - url: https://github.com/grafstrom/ORun
           - url: https://github.com/guibber/4caster
           - url: https://github.com/holubp/Connect-IQ-lap-max-speed
+            description: "Shows each lap's peak and best sustained speed"
           - url: https://github.com/imgrant/AuxHR
           - url: https://github.com/imgrant/EnergyExpenditureField
           - url: https://github.com/imgrant/FlexiRunner
@@ -280,12 +282,14 @@ categories:
           - url: https://github.com/dliedke/Meditate
           - url: https://github.com/eden159/garmin-checkpoint
           - url: https://github.com/electrofloat/BPTransport-Garmin
+            description: "Shows nearby Budapest public transport stops and times"
           - url: https://github.com/eriklupander/Fenix3GolfDistance
           - url: https://github.com/flori/S2C
           - url: https://github.com/floriangeigl/Meditate
             description: "Records meditation with heart rate, HRV, stress, and breath"
           - url: https://github.com/fmercado/telemeter
           - url: https://github.com/gaetanmarti/glidator
+            description: "Shows glider altitude, heading, speeds, and records flights"
           - url: https://github.com/gatkin/commute-tracker
           - url: https://github.com/georgefang13/STRIDE_CIQ_CustomBleProfile
           - url: https://github.com/gergo225/StepGetterWatch
