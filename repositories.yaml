@@ -874,6 +874,8 @@ categories:
             description: "Builds a training report and a 4-week plan from Connect"
           - url: https://github.com/Lallassu/garmin-runner
             description: "Plays a treadmill video at the pace streamed by the watch"
+          - url: https://github.com/roznet/connectstats
+            description: "Shows Connect and Strava activity stats"
   - name: Developer Tools
     subcategories:
       - name: Editors & LSP
