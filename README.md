@@ -319,19 +319,19 @@ Connect IQ apps, Garmin Connect API, FIT tools, maps, and integrations. This awe
 
 > Updated in the last two months, and still under the star threshold. Newest first.
 
-1. [electrofloat/BPTransport-Garmin](https://github.com/electrofloat/BPTransport-Garmin) ☆`2`
+1. Shows nearby Budapest public transport stops and times [electrofloat/BPTransport-Garmin](https://github.com/electrofloat/BPTransport-Garmin) ☆`2`
 1. Connect IQ workouts for steel mace and club training [serroba/mace-clubs](https://github.com/serroba/mace-clubs) ☆`1`
 1. Seaside - A minimalistic Garmin Watch Face [bombsimon/garmin-seaside](https://github.com/bombsimon/garmin-seaside) ☆`8`
 1. Monkey C linter, formatter, language server, and coverage [bombsimon/monkey-c-rs](https://github.com/bombsimon/monkey-c-rs) ☆`7`
 1. Neovim port of the official Monkey C VS Code extension [bombsimon/garmin-monkeyc.nvim](https://github.com/bombsimon/garmin-monkeyc.nvim) ☆`4`
-1. A data field for Garmin watches to calculate your hike difficulty [AlexBarinov/GarminHikeDifficulty](https://github.com/AlexBarinov/GarminHikeDifficulty) ☆`5`
+1. Scores hike difficulty from distance and elevation gain [AlexBarinov/GarminHikeDifficulty](https://github.com/AlexBarinov/GarminHikeDifficulty) ☆`5`
 1. Garmin Watch Face [zRenard/zRenardWatch](https://github.com/zRenard/zRenardWatch) ☆`0`
 1. Bus departures in Christchurch on a Garmin watch [mikeller/garmin-christchurch-bus-widget](https://github.com/mikeller/garmin-christchurch-bus-widget) ☆`6`
 1. Dive-site weather on a Garmin watch [mikeller/garmin-divesite-weather-widget](https://github.com/mikeller/garmin-divesite-weather-widget) ☆`3`
 1. Garmin widget for an openHAB home-automation server [openhab/openhab-garmin](https://github.com/openhab/openhab-garmin) ☆`7`
-1. This application - developed for Garmin watches - provides basic and comprehensive flight instruments for gliders. [gaetanmarti/glidator](https://github.com/gaetanmarti/glidator) ☆`1`
+1. Shows glider altitude, heading, speeds, and records flights [gaetanmarti/glidator](https://github.com/gaetanmarti/glidator) ☆`1`
 1. Garmin widget for evcc solar-powered EV charging [METIQ-Solutions/evcc-garmin](https://github.com/METIQ-Solutions/evcc-garmin) ☆`7`
-1. Simple Garmin Connect IQ app to enable per-lap maximum speed for Garmin Fenix watches. [holubp/Connect-IQ-lap-max-speed](https://github.com/holubp/Connect-IQ-lap-max-speed) ☆`2`
+1. Shows each lap's peak and best sustained speed [holubp/Connect-IQ-lap-max-speed](https://github.com/holubp/Connect-IQ-lap-max-speed) ☆`2`
 1. Garmin glance that runs actions on an Android phone [Karth01/Garmin-TaskerRemote](https://github.com/Karth01/Garmin-TaskerRemote) ☆`0`
 1. Plays a treadmill video at the pace streamed by the watch [Lallassu/garmin-runner](https://github.com/Lallassu/garmin-runner) ☆`6`
 1. PWM and battery for Begode, Leaperkim, Kingsong, and InMotion [blkfribourg/WheelDash](https://github.com/blkfribourg/WheelDash) ☆`7`
